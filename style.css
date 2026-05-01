@@ -1,0 +1,487 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+#pappa{
+    width: 55vw;
+    height: 150vh;
+    background-color:white;
+    margin-left: 400px;
+    margin-top: 10px;
+    padding: 15px 10px;
+    
+}
+#bachy{
+    width: 50px;
+    border-radius: 100px
+}
+body{
+    background-color: rgb(198, 198, 199);
+}
+p{
+    font-style: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: -40px 90px;
+}
+#main{
+    margin-top: 45px;
+    font-family: 'Courier New', Courier, monospace;
+}
+#kids{
+    width: 876px;
+    margin-left: 400px;
+    position: relative;
+    top: -1000px;
+}
+#read{
+    font-style: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: -1680px;
+    margin-left: 410px;
+    font-size: 18px;
+}
+#open{
+    margin-left: 410px;
+    font-size: 18px;
+    margin-top: 75px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#see{
+    margin-top: 665px;
+    margin-left: 410px;
+    color: rgb(63, 63, 199);
+}
+hr{
+    margin-top: 50px;
+}
+button{
+    background-color: #2270d5;
+     color: white;
+     margin-left: 1120px;
+     position: relative;
+     top: -50px;
+     padding: 15px;
+     border: none;
+     border-radius: 10px;
+}
+#thum{
+    position: relative;
+    top: 20px;
+    margin-left: 410px;
+    display: block;
+    width: 30px;
+}
+
+#heart{
+position: relative;
+    top: -10px;
+    margin-left: 438px;
+    display: block;
+    width: 30px;
+}
+#one{
+    font-family: 'Courier New', Courier, monospace;
+     margin-left: 473px;
+     position: relative;
+    top: 10px;
+}
+#two{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     margin-left: 1140px;
+     position: relative;
+    top: 35px;
+}
+#three{
+    margin-top: 100px;
+}
+#four{
+    width: 30px;
+     position: relative;
+    top: 140px;
+    margin-left: 420px;
+}
+#like{
+    position: relative;
+    top: 155px;
+    margin-left: 460px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#come{
+    width: 30px;
+     position: relative;
+    top: 175px;
+    margin-left:790px;
+}
+#five{
+    position: relative;
+    top: 190px;
+    margin-left: 830px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#in{
+    width: 30px;
+     position: relative;
+    top: 200px;
+    margin-left: 1160px;
+}
+#out{
+    position: relative;
+    top: 210px;
+    margin-left: 1200px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+#saqib{
+  width: 50px;
+    border-radius: 100px;
+    margin-top: 250px;
+    margin-left: 410px;
+    position: relative;
+    top: -70px;
+    margin-top: 390px;
+    
+}
+input{
+    width:700px;
+    padding: 10px;
+    position: relative;
+    top: -80px;
+    border-radius: 5px;
+    margin-left: 40px;
+    border-radius: 70px;
+}
+#emoji{
+    width: 30px;
+    position: relative;
+    right:80px;
+    top: -70px;
+}
+#photo{
+    width: 30px;
+    position: relative;
+    right:80px;
+    top: -70px;
+}
+#six{
+    width: 55vw;
+    height: 150vh;
+    background-color:white;
+    margin-left: 400px;
+    padding: 15px 10px;
+    margin-top: 90px;
+}
+#sufiyan{
+    width: 50px;
+    border-radius: 100px
+}
+#date{
+    margin-top: 45px;
+    font-family: 'Courier New', Courier, monospace;
+}
+#mountain{
+    width: 876px;
+    margin-left: -10px;
+    position: relative;
+    top:140px;
+}
+#dew{
+font-style: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: -545px;
+    margin-left: -4px;
+    font-size: 18px;
+}
+#tour{
+    margin-left: -1px;
+    font-size: 18px;
+    margin-top: 75px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#insight{
+    margin-top: 665px;
+    margin-left: -1px;
+    color: rgb(63, 63, 199);
+}
+#post{
+    background-color: #2270d5;
+     color: white;
+     margin-left: 700px;
+     position: relative;
+     top: -50px;
+     padding: 15px;
+     border: none;
+     border-radius: 10px;
+}
+#high{
+    position: relative;
+    top: -45px;
+    margin-left: -1px;
+    display: block;
+    width: 30px;
+}
+#mini{
+ position: relative;
+    top: -75px;
+    margin-left: 25px;
+    display: block;
+    width: 30px;   
+}
+#seven{
+    font-family: 'Courier New', Courier, monospace;
+     margin-left: 60px;
+     position: relative;
+    top: -60px;
+}
+#eight{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     margin-left: 720px;
+     position: relative;
+    top: -35px;
+}
+#snap{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     margin-left: 735px;
+     position: relative;
+    top: -14px;
+}
+#ray{
+     margin-top: 140px;
+}
+#nine{
+    width: 30px;
+     position: relative;
+    top: -30px;
+    margin-left: 20px;
+}
+#key{
+    position: relative;
+    top: -15px;
+    margin-left: 60px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#true{
+    width: 30px;
+     position: relative;
+    top: 1px;
+    margin-left:380px;
+}
+#ten{
+    position: relative;
+    top: 15px;
+    margin-left: 425px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#same{
+    position: relative;
+    top: 45px;
+    margin-left: 770px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#strong{
+     width: 30px;
+     position: relative;
+    top: 30px;
+    margin-left: 730px;
+}
+#no{
+    width: 50px;
+    border-radius: 100px;
+    margin-top: 165px;
+    margin-left: 10px;
+}
+#muhammad{
+    width:700px;
+    padding: 10px;
+    position: relative;
+    top: -15px;
+    border-radius: 5px;
+    margin-left: 40px;
+    border-radius: 70px;
+}
+#moji{
+     width: 30px;
+    position: relative;
+    right:80px;
+    top: -6px;
+}
+#hoto{
+    width: 30px;
+    position: relative;
+    right:-760px;
+    top: -45px;
+}
+#box{
+    width: 55vw;
+    height: 150vh;
+    background-color:white;
+    margin-left: 400px;
+    padding: 15px 10px;
+    margin-top: 90px;
+}
+#bilal{
+    margin-left: 10px;
+      width: 50px;
+    border-radius: 100px;
+    margin-top: 10px;
+}
+#ate{
+     margin-top: 45px;
+    font-family: 'Courier New', Courier, monospace;
+}
+#nic{
+    font-style: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 45px;
+    margin-left: 15px;
+    font-size: 18px;    
+}
+#hous{
+     width: 876px;
+    margin-left: -10px;
+    position: relative;
+    top:120px;
+}
+#farm{
+    margin-top: -500px;
+    position: relative;
+    right: 84px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#sight{
+     margin-top: 665px;
+    margin-left: 5px;
+    color: rgb(63, 63, 199);
+}
+#boost{
+    background-color: #2270d5;
+     color: white;
+     margin-left: 700px;
+     position: relative;
+     top: -53px;
+     padding: 15px;
+     border: none;
+     border-radius: 10px;
+}
+#mid{
+    position: relative;
+    top: -45px;
+    margin-left: -1px;
+    display: block;
+    width: 30px;
+}
+#min{
+    position: relative;
+    top: -75px;
+    margin-left: 25px;
+    display: block;
+    width: 30px;  
+}
+#seve{
+      font-family: 'Courier New', Courier, monospace;
+     margin-left: 60px;
+     position: relative;
+    top: -60px;
+}
+#eigh{
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     margin-left: 720px;
+     position: relative;
+    top: -35px;
+}
+#sna{
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     margin-left: 735px;
+     position: relative;
+    top: -14px;
+}
+#ra{
+   margin-top: 140px;
+}
+#nin{
+   width: 30px;
+     position: relative;
+    top: -30px;
+    margin-left: 20px;
+}
+#ky{
+    position: relative;
+    top: -15px;
+    margin-left: 60px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;  
+} 
+#tru{
+    width: 30px;
+     position: relative;
+    top: 1px;
+    margin-left:380px;
+}
+#ton{
+     position: relative;
+    top: 15px;
+    margin-left: 425px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#stron{
+       width: 30px;
+     position: relative;
+    top: 30px;
+    margin-left: 730px;
+}
+#sam{
+      position: relative;
+    top: 45px;
+    margin-left: 770px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#yes{
+    width: 50px;
+    border-radius: 100px;
+    margin-top: 165px;
+    margin-left: 10px;
+}
+#muhamma{
+      width:700px;
+    padding: 10px;
+    position: relative;
+    top: -15px;
+    border-radius: 5px;
+    margin-left: 40px;
+    border-radius: 70px;
+}
+#moj{
+    width: 30px;
+    position: relative;
+    right:80px;
+    top: -6px;
+}
+#hot{
+     width: 30px;
+    position: relative;
+    right:-760px;
+    top: -45px;
+}
+#box6{
+    background-color: rgb(206, 198, 198);
+    width: 875px;
+    height: 1px;
+    margin-left:400px;
+    margin-top: 50px;
+}
+#box7{
+    background-color: rgb(206, 198, 198);
+    width: 875px;
+    height: 1px;
+    margin-left:1px;
+    position: relative;
+    top: 100px;
+}
+#box8{
+     background-color: rgb(206, 198, 198);
+    width: 875px;
+    height: 1px;
+    margin-left:1px;
+    position: relative;
+    top: 190px;
+}
